@@ -190,7 +190,7 @@ namespace ImGuiNET.SampleProgram.XNA
         protected virtual void UpdateInput()
         {
             if (!_game.IsActive) return;
-            
+
             var io = ImGui.GetIO();
 
             var mouse = Mouse.GetState();
@@ -223,7 +223,7 @@ namespace ImGuiNET.SampleProgram.XNA
         private bool TryMapKeys(Keys key, out ImGuiKey imguikey)
         {
             //Special case not handed in the switch...
-            //If the actual key we put in is "None", return none and true. 
+            //If the actual key we put in is "None", return none and true.
             //otherwise, return none and false.
             if (key == Keys.None)
             {
@@ -390,7 +390,7 @@ namespace ImGuiNET.SampleProgram.XNA
                 {
                     ImDrawCmdPtr drawCmd = cmdList.CmdBuffer[cmdi];
 
-                    if (drawCmd.ElemCount == 0) 
+                    if (drawCmd.ElemCount == 0)
                     {
                         continue;
                     }
