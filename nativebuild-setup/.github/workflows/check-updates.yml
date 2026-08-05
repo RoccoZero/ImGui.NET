@@ -1,9 +1,13 @@
 name: Check for Dear ImGui Updates
 
+# Scheduled automatic checks disabled - use workflow_dispatch to run manually
+#on:
+#  schedule:
+#    # Run daily at midnight UTC
+#    - cron: '0 0 * * *'
+#  workflow_dispatch:
+
 on:
-  schedule:
-    # Run daily at midnight UTC
-    - cron: '0 0 * * *'
   workflow_dispatch:
 
 jobs:
